@@ -34,9 +34,7 @@ pengeluaran, dan laba bersih per bulan, tersimpan langsung di HP tanpa internet.
 
 ## Pembelajaran
 
-[Tulis 2-3 kalimat: apa yang paling Anda pelajari, misalnya cara kerja Room,
-atau cara memecahkan error Gradle.]
+Bisa mencari kesalahan terhadap syntax yang di ketik, dan mempelajari error terhadap syntax
 
 ## Pembuat
-
-[Nama Anda] - [link LinkedIn atau email]
+Dafa Syahdan Maulana - syahdandafa@gmai.com
