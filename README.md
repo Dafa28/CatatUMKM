@@ -37,4 +37,4 @@ pengeluaran, dan laba bersih per bulan, tersimpan langsung di HP tanpa internet.
 Bisa mencari kesalahan terhadap syntax yang di ketik, dan mempelajari error terhadap syntax
 
 ## Pembuat
-Dafa Syahdan Maulana - syahdandafa@gmai.com
+Dafa Syahdan Maulana - syahdandafa@gmail.com
